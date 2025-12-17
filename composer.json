@@ -1,0 +1,23 @@
+{
+    "name": "boopathi/jfinder",
+    "description": "Self-hosted Job Finder & Tracker with AI",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.0",
+        "ext-pdo": "*",
+        "ext-json": "*",
+        "ext-curl": "*"
+    },
+    "authors": [
+        {
+            "name": "Boopathi R",
+            "email": "boopathirbk77@gmail.com"
+        }
+    ]
+}
